@@ -1,0 +1,2 @@
+esta es una nombre generado por c++ por el compilado por ellos de cabia el nombre: _Z10julia_simdddddjjiPj
+por eso se debe indicar que no compile en c++ y lo haga en c para no tener el nombre raro

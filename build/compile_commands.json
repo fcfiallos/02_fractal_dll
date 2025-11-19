@@ -1,0 +1,38 @@
+[
+{
+  "directory": "C:/tools/ProgramacionParalela/02_fractal_dll/build",
+  "command": "c:\\tools\\mingw64\\bin\\g++.exe -Dfractal_julia_EXPORTS -DCMAKE_INTDIR=\\\"Debug\\\"  -mavx2  -g -o CMakeFiles\\fractal_julia.dir\\Debug\\palette.cpp.obj -c C:\\tools\\ProgramacionParalela\\02_fractal_dll\\palette.cpp",
+  "file": "C:/tools/ProgramacionParalela/02_fractal_dll/palette.cpp",
+  "output": "C:/tools/ProgramacionParalela/02_fractal_dll/build/CMakeFiles/fractal_julia.dir/Debug/palette.cpp.obj"
+},
+{
+  "directory": "C:/tools/ProgramacionParalela/02_fractal_dll/build",
+  "command": "c:\\tools\\mingw64\\bin\\g++.exe -Dfractal_julia_EXPORTS -DCMAKE_INTDIR=\\\"Debug\\\"  -mavx2  -g -o CMakeFiles\\fractal_julia.dir\\Debug\\fractal_simd.cpp.obj -c C:\\tools\\ProgramacionParalela\\02_fractal_dll\\fractal_simd.cpp",
+  "file": "C:/tools/ProgramacionParalela/02_fractal_dll/fractal_simd.cpp",
+  "output": "C:/tools/ProgramacionParalela/02_fractal_dll/build/CMakeFiles/fractal_julia.dir/Debug/fractal_simd.cpp.obj"
+},
+{
+  "directory": "C:/tools/ProgramacionParalela/02_fractal_dll/build",
+  "command": "c:\\tools\\mingw64\\bin\\g++.exe -Dfractal_julia_EXPORTS -DCMAKE_INTDIR=\\\"Release\\\"  -mavx2  -O3 -DNDEBUG -o CMakeFiles\\fractal_julia.dir\\Release\\palette.cpp.obj -c C:\\tools\\ProgramacionParalela\\02_fractal_dll\\palette.cpp",
+  "file": "C:/tools/ProgramacionParalela/02_fractal_dll/palette.cpp",
+  "output": "C:/tools/ProgramacionParalela/02_fractal_dll/build/CMakeFiles/fractal_julia.dir/Release/palette.cpp.obj"
+},
+{
+  "directory": "C:/tools/ProgramacionParalela/02_fractal_dll/build",
+  "command": "c:\\tools\\mingw64\\bin\\g++.exe -Dfractal_julia_EXPORTS -DCMAKE_INTDIR=\\\"Release\\\"  -mavx2  -O3 -DNDEBUG -o CMakeFiles\\fractal_julia.dir\\Release\\fractal_simd.cpp.obj -c C:\\tools\\ProgramacionParalela\\02_fractal_dll\\fractal_simd.cpp",
+  "file": "C:/tools/ProgramacionParalela/02_fractal_dll/fractal_simd.cpp",
+  "output": "C:/tools/ProgramacionParalela/02_fractal_dll/build/CMakeFiles/fractal_julia.dir/Release/fractal_simd.cpp.obj"
+},
+{
+  "directory": "C:/tools/ProgramacionParalela/02_fractal_dll/build",
+  "command": "c:\\tools\\mingw64\\bin\\g++.exe -Dfractal_julia_EXPORTS -DCMAKE_INTDIR=\\\"RelWithDebInfo\\\"  -mavx2  -O2 -g -DNDEBUG -o CMakeFiles\\fractal_julia.dir\\RelWithDebInfo\\palette.cpp.obj -c C:\\tools\\ProgramacionParalela\\02_fractal_dll\\palette.cpp",
+  "file": "C:/tools/ProgramacionParalela/02_fractal_dll/palette.cpp",
+  "output": "C:/tools/ProgramacionParalela/02_fractal_dll/build/CMakeFiles/fractal_julia.dir/RelWithDebInfo/palette.cpp.obj"
+},
+{
+  "directory": "C:/tools/ProgramacionParalela/02_fractal_dll/build",
+  "command": "c:\\tools\\mingw64\\bin\\g++.exe -Dfractal_julia_EXPORTS -DCMAKE_INTDIR=\\\"RelWithDebInfo\\\"  -mavx2  -O2 -g -DNDEBUG -o CMakeFiles\\fractal_julia.dir\\RelWithDebInfo\\fractal_simd.cpp.obj -c C:\\tools\\ProgramacionParalela\\02_fractal_dll\\fractal_simd.cpp",
+  "file": "C:/tools/ProgramacionParalela/02_fractal_dll/fractal_simd.cpp",
+  "output": "C:/tools/ProgramacionParalela/02_fractal_dll/build/CMakeFiles/fractal_julia.dir/RelWithDebInfo/fractal_simd.cpp.obj"
+}
+]

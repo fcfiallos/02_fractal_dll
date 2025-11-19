@@ -1,0 +1,5 @@
+# ninja log v7
+14	150	7852591067957000	CMakeFiles/fractal_julia.dir/Release/palette.cpp.obj	85b2c14f3e03e3b7
+21	705	7852596404619458	CMakeFiles/fractal_julia.dir/Release/fractal_simd.cpp.obj	f75f4a507cb5823f
+706	1188	7852596412093289	Release/libfractal_julia.dll	a5b366db8508733a
+706	1188	7852596412093289	Release/libfractal_julia.dll.a	a5b366db8508733a
