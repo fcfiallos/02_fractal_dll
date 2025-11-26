@@ -12,7 +12,7 @@ build libfractal_julia.dll: phony RelWithDebInfo/libfractal_julia.dll
 
 
 #############################################
-# Folder: C:/tools/ProgramacionParalela/02_fractal_dll/build
+# Folder: C:/tools/Proyectos/02_fractal_dll/build
 
 build all: phony all$:RelWithDebInfo
 

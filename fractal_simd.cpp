@@ -91,7 +91,7 @@ void julia_simd(double x_min, double y_min, double x_max,
                     }
                     else
                     {
-                        pixel_buffer[index] = 0xFF000000;
+                        pixel_buffer[index] = 0x000000FF;
                     }
                 }
             }

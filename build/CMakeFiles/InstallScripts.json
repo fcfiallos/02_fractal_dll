@@ -5,7 +5,7 @@
 	],
 	"InstallScripts" : 
 	[
-		"C:/tools/ProgramacionParalela/02_fractal_dll/build/cmake_install.cmake"
+		"C:/tools/Proyectos/02_fractal_dll/build/cmake_install.cmake"
 	],
 	"Parallel" : false
 }

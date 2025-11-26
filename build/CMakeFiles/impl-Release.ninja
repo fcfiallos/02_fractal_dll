@@ -43,7 +43,7 @@ include CMakeFiles/common.ninja
 
 build cmake_object_order_depends_target_fractal_julia_RELEASE: phony || .
 
-build CMakeFiles/fractal_julia.dir/Release/palette.cpp.obj: CXX_COMPILER__fractal_julia_unscanned_Release C$:/tools/ProgramacionParalela/02_fractal_dll/palette.cpp || cmake_object_order_depends_target_fractal_julia_RELEASE
+build CMakeFiles/fractal_julia.dir/Release/palette.cpp.obj: CXX_COMPILER__fractal_julia_unscanned_Release C$:/tools/Proyectos/02_fractal_dll/palette.cpp || cmake_object_order_depends_target_fractal_julia_RELEASE
   CONFIG = Release
   DEFINES = -Dfractal_julia_EXPORTS -DCMAKE_INTDIR=\"Release\"
   DEP_FILE = CMakeFiles\fractal_julia.dir\Release\palette.cpp.obj.d
@@ -51,7 +51,7 @@ build CMakeFiles/fractal_julia.dir/Release/palette.cpp.obj: CXX_COMPILER__fracta
   OBJECT_DIR = CMakeFiles\fractal_julia.dir\Release
   OBJECT_FILE_DIR = CMakeFiles\fractal_julia.dir\Release
 
-build CMakeFiles/fractal_julia.dir/Release/fractal_simd.cpp.obj: CXX_COMPILER__fractal_julia_unscanned_Release C$:/tools/ProgramacionParalela/02_fractal_dll/fractal_simd.cpp || cmake_object_order_depends_target_fractal_julia_RELEASE
+build CMakeFiles/fractal_julia.dir/Release/fractal_simd.cpp.obj: CXX_COMPILER__fractal_julia_unscanned_Release C$:/tools/Proyectos/02_fractal_dll/fractal_simd.cpp || cmake_object_order_depends_target_fractal_julia_RELEASE
   CONFIG = Release
   DEFINES = -Dfractal_julia_EXPORTS -DCMAKE_INTDIR=\"Release\"
   DEP_FILE = CMakeFiles\fractal_julia.dir\Release\fractal_simd.cpp.obj.d
@@ -73,7 +73,7 @@ build Release/libfractal_julia.dll Release/libfractal_julia.dll.a: CXX_SHARED_LI
   LINK_FLAGS = -shared
   LINK_LIBRARIES = -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
   OBJECT_DIR = CMakeFiles\fractal_julia.dir\Release
-  POST_BUILD = C:\WINDOWS\system32\cmd.exe /C "cd /D C:\tools\ProgramacionParalela\02_fractal_dll\build && C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -noprofile -executionpolicy Bypass -file c:/tools/vcpkg/scripts/buildsystems/msbuild/applocal.ps1 -targetBinary C:/tools/ProgramacionParalela/02_fractal_dll/build/Release/libfractal_julia.dll -installedDir c:/tools/vcpkg/installed/x64-mingw-dynamic/bin -OutVariable out"
+  POST_BUILD = C:\WINDOWS\system32\cmd.exe /C "cd /D C:\tools\Proyectos\02_fractal_dll\build && C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -noprofile -executionpolicy Bypass -file c:/tools/vcpkg/scripts/buildsystems/msbuild/applocal.ps1 -targetBinary C:/tools/Proyectos/02_fractal_dll/build/Release/libfractal_julia.dll -installedDir c:/tools/vcpkg/installed/x64-mingw-dynamic/bin -OutVariable out"
   PRE_LINK = cd .
   RESTAT = 1
   TARGET_FILE = Release\libfractal_julia.dll
@@ -86,7 +86,7 @@ build libfractal_julia.dll$:Release: phony Release/libfractal_julia.dll
 
 
 #############################################
-# Folder: C:/tools/ProgramacionParalela/02_fractal_dll/build
+# Folder: C:/tools/Proyectos/02_fractal_dll/build
 
 build all$:Release: phony Release/libfractal_julia.dll
 

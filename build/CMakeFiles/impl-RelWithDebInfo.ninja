@@ -43,7 +43,7 @@ include CMakeFiles/common.ninja
 
 build cmake_object_order_depends_target_fractal_julia_RELWITHDEBINFO: phony || .
 
-build CMakeFiles/fractal_julia.dir/RelWithDebInfo/palette.cpp.obj: CXX_COMPILER__fractal_julia_unscanned_RelWithDebInfo C$:/tools/ProgramacionParalela/02_fractal_dll/palette.cpp || cmake_object_order_depends_target_fractal_julia_RELWITHDEBINFO
+build CMakeFiles/fractal_julia.dir/RelWithDebInfo/palette.cpp.obj: CXX_COMPILER__fractal_julia_unscanned_RelWithDebInfo C$:/tools/Proyectos/02_fractal_dll/palette.cpp || cmake_object_order_depends_target_fractal_julia_RELWITHDEBINFO
   CONFIG = RelWithDebInfo
   DEFINES = -Dfractal_julia_EXPORTS -DCMAKE_INTDIR=\"RelWithDebInfo\"
   DEP_FILE = CMakeFiles\fractal_julia.dir\RelWithDebInfo\palette.cpp.obj.d
@@ -51,7 +51,7 @@ build CMakeFiles/fractal_julia.dir/RelWithDebInfo/palette.cpp.obj: CXX_COMPILER_
   OBJECT_DIR = CMakeFiles\fractal_julia.dir\RelWithDebInfo
   OBJECT_FILE_DIR = CMakeFiles\fractal_julia.dir\RelWithDebInfo
 
-build CMakeFiles/fractal_julia.dir/RelWithDebInfo/fractal_simd.cpp.obj: CXX_COMPILER__fractal_julia_unscanned_RelWithDebInfo C$:/tools/ProgramacionParalela/02_fractal_dll/fractal_simd.cpp || cmake_object_order_depends_target_fractal_julia_RELWITHDEBINFO
+build CMakeFiles/fractal_julia.dir/RelWithDebInfo/fractal_simd.cpp.obj: CXX_COMPILER__fractal_julia_unscanned_RelWithDebInfo C$:/tools/Proyectos/02_fractal_dll/fractal_simd.cpp || cmake_object_order_depends_target_fractal_julia_RELWITHDEBINFO
   CONFIG = RelWithDebInfo
   DEFINES = -Dfractal_julia_EXPORTS -DCMAKE_INTDIR=\"RelWithDebInfo\"
   DEP_FILE = CMakeFiles\fractal_julia.dir\RelWithDebInfo\fractal_simd.cpp.obj.d
@@ -73,7 +73,7 @@ build RelWithDebInfo/libfractal_julia.dll RelWithDebInfo/libfractal_julia.dll.a:
   LINK_FLAGS = -shared
   LINK_LIBRARIES = -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
   OBJECT_DIR = CMakeFiles\fractal_julia.dir\RelWithDebInfo
-  POST_BUILD = C:\WINDOWS\system32\cmd.exe /C "cd /D C:\tools\ProgramacionParalela\02_fractal_dll\build && C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -noprofile -executionpolicy Bypass -file c:/tools/vcpkg/scripts/buildsystems/msbuild/applocal.ps1 -targetBinary C:/tools/ProgramacionParalela/02_fractal_dll/build/RelWithDebInfo/libfractal_julia.dll -installedDir c:/tools/vcpkg/installed/x64-mingw-dynamic/bin -OutVariable out"
+  POST_BUILD = C:\WINDOWS\system32\cmd.exe /C "cd /D C:\tools\Proyectos\02_fractal_dll\build && C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -noprofile -executionpolicy Bypass -file c:/tools/vcpkg/scripts/buildsystems/msbuild/applocal.ps1 -targetBinary C:/tools/Proyectos/02_fractal_dll/build/RelWithDebInfo/libfractal_julia.dll -installedDir c:/tools/vcpkg/installed/x64-mingw-dynamic/bin -OutVariable out"
   PRE_LINK = cd .
   RESTAT = 1
   TARGET_FILE = RelWithDebInfo\libfractal_julia.dll
@@ -86,7 +86,7 @@ build libfractal_julia.dll$:RelWithDebInfo: phony RelWithDebInfo/libfractal_juli
 
 
 #############################################
-# Folder: C:/tools/ProgramacionParalela/02_fractal_dll/build
+# Folder: C:/tools/Proyectos/02_fractal_dll/build
 
 build all$:RelWithDebInfo: phony RelWithDebInfo/libfractal_julia.dll
 

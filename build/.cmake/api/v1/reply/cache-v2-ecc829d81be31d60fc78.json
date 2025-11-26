@@ -43,7 +43,7 @@
 				}
 			],
 			"type" : "INTERNAL",
-			"value" : "c:/tools/ProgramacionParalela/02_fractal_dll/build"
+			"value" : "c:/tools/Proyectos/02_fractal_dll/build"
 		},
 		{
 			"name" : "CMAKE_CACHE_MAJOR_VERSION",
@@ -575,7 +575,7 @@
 				}
 			],
 			"type" : "STATIC",
-			"value" : "C:/tools/ProgramacionParalela/02_fractal_dll/build/CMakeFiles/pkgRedirects"
+			"value" : "C:/tools/Proyectos/02_fractal_dll/build/CMakeFiles/pkgRedirects"
 		},
 		{
 			"name" : "CMAKE_GENERATOR",
@@ -647,7 +647,7 @@
 				}
 			],
 			"type" : "INTERNAL",
-			"value" : "C:/tools/ProgramacionParalela/02_fractal_dll"
+			"value" : "C:/tools/Proyectos/02_fractal_dll"
 		},
 		{
 			"name" : "CMAKE_INSTALL_PREFIX",
@@ -1319,7 +1319,7 @@
 				}
 			],
 			"type" : "STATIC",
-			"value" : "C:/tools/ProgramacionParalela/02_fractal_dll/build"
+			"value" : "C:/tools/Proyectos/02_fractal_dll/build"
 		},
 		{
 			"name" : "FractalJulia_IS_TOP_LEVEL",
@@ -1343,7 +1343,7 @@
 				}
 			],
 			"type" : "STATIC",
-			"value" : "C:/tools/ProgramacionParalela/02_fractal_dll"
+			"value" : "C:/tools/Proyectos/02_fractal_dll"
 		},
 		{
 			"name" : "VCPKG_APPLOCAL_DEPS",

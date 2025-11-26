@@ -80,7 +80,7 @@ rule CUSTOM_COMMAND
 # Rule for re-running cmake.
 
 rule RERUN_CMAKE
-  command = C:\tools\mingw64\bin\cmake.exe --regenerate-during-build -SC:\tools\ProgramacionParalela\02_fractal_dll -BC:\tools\ProgramacionParalela\02_fractal_dll\build
+  command = C:\tools\mingw64\bin\cmake.exe --regenerate-during-build -SC:\tools\Proyectos\02_fractal_dll -BC:\tools\Proyectos\02_fractal_dll\build
   description = Re-running CMake...
   generator = 1
 
